@@ -1,0 +1,45 @@
+/* ================= FEATURES SECTION ================= */
+.features {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    padding: 30px 80px;
+    border-top: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+
+    flex-wrap: wrap;
+}
+
+/* ================= FEATURE BOX ================= */
+.feature-box {
+    flex: 1;
+    min-width: 180px;
+    text-align: center;
+}
+
+/* Title */
+.feature-box h4 {
+    font-size: 14px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+/* Description */
+.feature-box p {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .features {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .feature-box {
+        flex: 1 1 45%;
+    }
+}

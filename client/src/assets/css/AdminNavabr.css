@@ -1,0 +1,148 @@
+/* ================= ADMIN NAVBAR ================= */
+.admin-navbar {
+    height: 70px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 20px;
+
+    background: #020617;
+    border-bottom: 1px solid #1e293b;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* ================= LEFT ================= */
+.admin-left h3 {
+    color: #38bdf8;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* ================= SEARCH ================= */
+.admin-search {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.admin-search input {
+    width: 300px;
+    padding: 10px 14px;
+
+    border-radius: 8px;
+    border: 1px solid #1e293b;
+
+    background: #0f172a;
+    color: #e5e7eb;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+.admin-search input:focus {
+    border-color: #38bdf8;
+}
+
+/* ================= RIGHT ================= */
+.admin-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+/* ================= ICON ================= */
+.icon {
+    font-size: 18px;
+    color: #94a3b8;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.icon:hover {
+    color: #38bdf8;
+    transform: scale(1.1);
+}
+
+/* ================= USER ================= */
+.admin-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* AVATAR */
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    color: #fff;
+    font-weight: 600;
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.avatar:hover {
+    transform: scale(1.1);
+}
+
+/* ================= BUTTONS ================= */
+.logout-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+
+    background: #ef4444;
+    color: #fff;
+
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #dc2626;
+}
+
+.login-btn {
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid #38bdf8;
+
+    background: transparent;
+    color: #38bdf8;
+
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: #38bdf8;
+    color: #020617;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .admin-search {
+        display: none;
+    }
+
+    .admin-left h3 {
+        font-size: 14px;
+    }
+}

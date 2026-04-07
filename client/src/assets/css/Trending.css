@@ -1,0 +1,43 @@
+/* ================= TRENDING SECTION ================= */
+.trending {
+    padding: 50px 5%;
+}
+
+.trending h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 600;
+    color: #111;
+}
+
+/* ================= PRODUCT GRID ================= */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* ================= STATES ================= */
+.loading,
+.error,
+.empty {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 16px;
+    color: #555;
+}
+
+.error {
+    color: #f87171;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .trending {
+        padding: 30px 4%;
+    }
+
+    .trending h2 {
+        font-size: 22px;
+    }
+}

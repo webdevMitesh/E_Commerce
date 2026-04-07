@@ -1,0 +1,117 @@
+/* ================= HERO SECTION ================= */
+.hero {
+    width: 100%;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+
+    background: linear-gradient(to right, #f8f9fa, #ffffff);
+}
+
+/* ================= CONTAINER ================= */
+.hero-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    padding: 0 5%;
+}
+
+/* ================= TEXT ================= */
+.hero-text {
+    flex: 1;
+    max-width: 500px;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 700;
+    color: #e53935;
+}
+
+.hero-subtitle {
+    font-size: 28px;
+    margin: 10px 0;
+    color: #6b7280;
+}
+
+.hero-description {
+    margin: 20px 0;
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+/* ================= BUTTONS ================= */
+.hero-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-btn {
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+/* Primary Button */
+.hero-btn.primary {
+    background-color: #111;
+    color: #ffffff;
+}
+
+.hero-btn.primary:hover {
+    background-color: #333;
+}
+
+/* Secondary Button */
+.hero-btn.secondary {
+    background: transparent;
+    border: 1px solid #111;
+    color: #111;
+}
+
+.hero-btn.secondary:hover {
+    background-color: #111;
+    color: #ffffff;
+}
+
+/* ================= IMAGE ================= */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 450px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-title {
+        font-size: 36px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .hero-image img {
+        width: 300px;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+}

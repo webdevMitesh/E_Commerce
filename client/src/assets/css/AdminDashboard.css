@@ -1,0 +1,11 @@
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    background-color: #020617;
+}
+
+.main {
+    flex: 1;
+    padding: 24px;
+    color: #ffffff;
+}

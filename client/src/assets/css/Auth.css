@@ -1,0 +1,105 @@
+/* ================= AUTH CONTAINER ================= */
+.auth-container {
+    display: flex;
+    height: 100vh;
+    font-family: sans-serif;
+}
+
+/* ================= LEFT PANEL ================= */
+.auth-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #1e3a8a, #9333ea);
+    color: #ffffff;
+    text-align: center;
+}
+
+.auth-left h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.auth-left p {
+    opacity: 0.8;
+    font-size: 14px;
+}
+
+/* ================= RIGHT PANEL ================= */
+.auth-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #020617;
+}
+
+/* ================= AUTH BOX ================= */
+.auth-box {
+    width: 360px;
+    padding: 30px;
+    border-radius: 16px;
+
+    background-color: #0f172a;
+    color: #ffffff;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.auth-box h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* ================= INPUTS ================= */
+.auth-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+/* ================= BUTTON ================= */
+.auth-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: linear-gradient(135deg, #3b82f6, #9333ea);
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: opacity 0.3s ease;
+}
+
+.auth-box button:hover {
+    opacity: 0.9;
+}
+
+/* ================= LINK TEXT ================= */
+.auth-box p {
+    margin-top: 15px;
+    text-align: center;
+
+    color: #38bdf8;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* ================= ERROR ================= */
+.error {
+    color: #f87171;
+    font-size: 14px;
+    margin-bottom: 10px;
+}

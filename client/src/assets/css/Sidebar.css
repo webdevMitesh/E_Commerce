@@ -1,0 +1,100 @@
+/* ================= SIDEBAR ================= */
+/* ================= SIDEBAR ================= */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    position: fixed;
+    /* 🔥 IMPORTANT */
+    top: 0;
+    left: 0;
+
+    background: #020617;
+    color: #e5e7eb;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 20px 14px;
+    font-family: sans-serif;
+    border-right: 1px solid #1e293b;
+}
+
+/* ================= LOGO ================= */
+.sidebar .logo {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    cursor: pointer;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+/* ================= MENU ================= */
+.sidebar .menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* MENU ITEM */
+.sidebar .menu li {
+    margin-bottom: 6px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+/* LINK */
+.sidebar .menu li a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    text-decoration: none;
+    color: inherit;
+    font-size: 14px;
+    border-radius: 10px;
+}
+
+/* ICON */
+.sidebar .menu li a svg {
+    font-size: 16px;
+}
+
+/* HOVER */
+.sidebar .menu li:hover {
+    background: #1e293b;
+    transform: translateX(3px);
+}
+
+/* ACTIVE */
+.sidebar .menu li.active {
+    background: linear-gradient(135deg, #facc15, #fbbf24);
+    color: #000;
+    font-weight: 600;
+}
+
+/* ================= FOOTER ================= */
+.sidebar-footer {
+    padding: 16px;
+    border-radius: 12px;
+    background: #1e293b;
+}
+
+/* LOGOUT BUTTON */
+.sidebar-footer button {
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #ef4444;
+    color: #fff;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.sidebar-footer button:hover {
+    background: #dc2626;
+    transform: translateY(-1px);
+}

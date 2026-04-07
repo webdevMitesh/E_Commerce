@@ -1,0 +1,158 @@
+/* ================= NAVBAR ================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: 70px;
+
+    background: #020617;
+    border-bottom: 1px solid #1e293b;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+
+    z-index: 1000;
+}
+
+/* 🔥 INNER CONTAINER */
+.navbar-container {
+    max-width: 1200px;
+    /* control width */
+    margin: 0 auto;
+    /* center */
+    height: 100%;
+
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+
+    padding: 0 20px;
+}
+
+/* LEFT */
+.navbar-left {
+    justify-self: start;
+}
+
+.navbar-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* CENTER */
+.nav-links {
+    justify-self: center;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links span {
+    font-size: 14px;
+    color: #94a3b8;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-links span:hover,
+.nav-links .active {
+    color: #38bdf8;
+}
+
+/* RIGHT */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* ICON */
+.nav-icon {
+    font-size: 18px;
+    color: #cbd5f5;
+    cursor: pointer;
+}
+
+.nav-icon:hover {
+    color: #38bdf8;
+}
+
+/* AVATAR */
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ================= USER DROPDOWN ================= */
+.user-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* AVATAR */
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* DROPDOWN */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    /* 🔥 attach directly below avatar */
+    right: 0;
+
+    width: 180px;
+    margin-top: 6px;
+    /* small spacing but still safe */
+
+    background: #0f172a;
+    border-radius: 10px;
+    border: 1px solid #1e293b;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-5px);
+
+    transition: all 0.25s ease;
+    z-index: 999;
+}
+
+/* SHOW DROPDOWN */
+.user-dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* ITEM */
+.dropdown-menu div {
+    padding: 10px 14px;
+    color: #e5e7eb;
+    cursor: pointer;
+}
+
+.dropdown-menu div:hover {
+    background: #1e293b;
+}
+
+/* LOGOUT */
+.dropdown-menu .logout {
+    color: #f87171;
+}
